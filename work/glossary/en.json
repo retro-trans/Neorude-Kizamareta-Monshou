@@ -1,0 +1,121 @@
+{
+  "status": "Working English spellings. Confirm against official Latin text when found.",
+  "references": [
+    "https://w.atwiki.jp/gcmatome/pages/3341.html",
+    "https://consoledictionary.com/games/23347",
+    "https://www.gavas.jp/blog/archives/9011"
+  ],
+  "characters": {
+    "シィール": [
+      "Sheel",
+      "Girl who runs a shop. Speaks in short, direct phrases. Scene 00 and 01."
+    ],
+    "リムファイア": [
+      "Rimfire",
+      "Female sky pirate. Called Princess by crew. Blunt, gives orders. Scenes 01 and 03."
+    ],
+    "ユグドラシル": [
+      "Yggdrasil",
+      "Young man treating the children. Polite and hesitant. Scenes 00, 01, 08."
+    ],
+    "ゆぐ": [
+      "Ygg",
+      "Children's nickname for Yggdrasil. Scene 06."
+    ],
+    "フェンリル": [
+      "Fenrir",
+      "Addresses Yggdrasil as Master. Formal and protective. Scenes 05 and 07."
+    ],
+    "アスガルド": [
+      "Asgard",
+      "Scene 10"
+    ],
+    "ラグナレク": [
+      "Ragnarok",
+      "Scene 10"
+    ],
+    "オーディン": [
+      "Odin",
+      "Scene 10"
+    ],
+    "ハワード": [
+      "Howard",
+      "Owner of mansion in scene 04"
+    ],
+    "アベル": [
+      "Abel",
+      "Child in the cave"
+    ],
+    "ディア": [
+      "Dia",
+      "One of the children"
+    ],
+    "リゴー": [
+      "Rigo",
+      "Pirate crew"
+    ],
+    "アルトー": [
+      "Alto",
+      "Pirate crew"
+    ],
+    "ルーフレイン": [
+      "Rufrain",
+      "Bonus story. Provisional."
+    ]
+  },
+  "terms": {
+    "マスター": "Master",
+    "姫さま": "Princess",
+    "呪音文明": "civilization of Spelltones",
+    "ノルンゲストシリーズ": "Norngest series",
+    "異神": "Other Gods",
+    "封印の紋章": "Seal of Binding",
+    "大陸船": "airship",
+    "結界機": "barrier generator",
+    "音機兵": "sonic soldier",
+    "薬草": "medicinal herbs",
+    "アルファーウ": "Alfau",
+    "ラファーウ洞窟": "Rafau Cave",
+    "時の塔": "Tower of Time",
+    "六花の迷宮": "Snow Maze",
+    "ディメンションゲート": "Dimension Gate",
+    "ハーミア": "Harmia",
+    "異水晶": "Otherworld Crystal",
+    "封印者": "Sealed Ones",
+    "古代船": "ancient ship",
+    "呪音機関": "Spelltone engine",
+    "魔導銃": "magic gun",
+    "七つ道具": "Toolkit",
+    "高級七つ道具": "Deluxe Toolkit",
+    "オープンロック": "Unlock",
+    "上級オープンロック": "High Unlock",
+    "スピリア草": "Spiria",
+    "解魔草": "Dispel Herb",
+    "三日月草": "Crescent Grass",
+    "五月草": "May Grass",
+    "五月病": "May blues",
+    "魔力の笛": "Magic Flute",
+    "黒龍のウロコ": "Black Dragon Scale",
+    "ゴルダ": "Golda",
+    "エンジェルフォール": "Angel Fall"
+  },
+  "policy": "Use natural titles in English. Keep Master for Fenrir and Princess for the crew. Keep Sheel terse. Short menu names include Black Scale and Otherworld Gem.",
+  "title": {
+    "刻まれた紋章": "The Engraved Crest"
+  },
+  "sceneLabels": {
+    "ユグドラシル": "Ygg",
+    "フェンリル": "Fenrir",
+    "シィール": "Sheel",
+    "リムファイア": "Rimfire",
+    "アベル": "Abel",
+    "アルトー": "Alto",
+    "子供達": "Kids",
+    "バイス": "Vice",
+    "クロム": "Chrome",
+    "ディア": "Dia",
+    "リゴー": "Rigo",
+    "ハワード": "Howard",
+    "リム": "Rim"
+  }
+}
